@@ -13,6 +13,8 @@ import { hayNotas, NotasDePlano, tituloNotas } from "@/components/secciones/Nota
 import { Observaciones } from "@/components/secciones/Observaciones";
 import { RelatoObra } from "@/components/secciones/RelatoObra";
 import { Zonas } from "@/components/secciones/Zonas";
+import { MapaGoogle } from "@/components/MapaGoogle";
+import { datosMapa } from "@/lib/mapa";
 import { mensajeInicio } from "@/lib/mensajes";
 import { dosCifras } from "@/lib/textos";
 import config from "@/site.config";
@@ -84,7 +86,9 @@ export default function Page() {
 
       <HojaMedicionServidor servicios={servicios} contacto={contacto} n={n.hoja} />
 
-      <Zonas zonas={zonas} n={n.zonas} />
+      <Zonas zonas={zonas} n={n.zonas}>
+        <MapaGoogle {...datosMapa(config)} />
+      </Zonas>
 
       {preguntas.length > 0 && (
         <section id="preguntas" aria-labelledby="titulo-preguntas" className="gutter seccion">

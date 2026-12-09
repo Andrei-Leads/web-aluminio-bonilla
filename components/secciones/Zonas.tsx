@@ -1,8 +1,10 @@
+import type { ReactNode } from "react";
+
 import { Encabezado } from "@/components/Encabezado";
 import { dosCifras } from "@/lib/textos";
 
 /** `Zonas` (encargo §6.9): lista en dos columnas con número de orden («01 Alboraya…»). Nunca enlaces. */
-export function Zonas({ zonas, n }: { zonas: readonly string[]; n?: string }) {
+export function Zonas({ zonas, n, children }: { zonas: readonly string[]; n?: string; children?: ReactNode }) {
   if (zonas.length === 0) return null;
   return (
     <section id="zonas" aria-labelledby="titulo-zonas" className="gutter seccion">
@@ -15,6 +17,7 @@ export function Zonas({ zonas, n }: { zonas: readonly string[]; n?: string }) {
           </li>
         ))}
       </ol>
+      {children && <div className="mt-8">{children}</div>}
     </section>
   );
 }

@@ -2,10 +2,12 @@ import type { Metadata } from "next";
 import { BotonLlamada, BotonWhatsApp, horarioVisible, listaY, metadatosPagina, telefonoVisible, urlComoLlegar } from "@andrei-leads/core";
 
 import { Pareja } from "@/components/Botones";
+import { MapaGoogle } from "@/components/MapaGoogle";
 import { Marco } from "@/components/Marco";
 import { CabeceraInterior } from "@/components/secciones/CabeceraInterior";
 import { CtaFinal } from "@/components/secciones/CtaFinal";
 import { mensajeInicio } from "@/lib/mensajes";
+import { datosMapa } from "@/lib/mapa";
 import { lamina } from "@/lib/navegacion";
 import config from "@/site.config";
 
@@ -14,7 +16,7 @@ export const metadata: Metadata = metadatosPagina(config, { ruta: "/contacto", t
 /**
  * /contacto (encargo §7): la pareja arriba del todo y un cajetín grande con teléfono (en tamaño
  * titular, como `BotonLlamada`), WhatsApp, email, dirección con «Cómo llegar» (enlace a la ficha de
- * Google o a Google Maps; nunca un mapa incrustado), horario y zonas.
+ * Google o a Google Maps), horario y zonas. Debajo, el mapa de Google, que solo se carga al pulsar.
  */
 export default function Page() {
   const { contacto, zonas } = config;
@@ -94,6 +96,10 @@ export default function Page() {
             </div>
           )}
         </dl>
+      </section>
+
+      <section aria-label="Mapa" className="gutter pt-[clamp(24px,4vw,40px)]">
+        <MapaGoogle {...datosMapa(config)} />
       </section>
 
       <CtaFinal contacto={contacto} mensaje={mensaje} />

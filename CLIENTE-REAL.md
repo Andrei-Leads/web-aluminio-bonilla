@@ -11,6 +11,7 @@ Lead «Aluminio y PVC P.Bonilla» (Sedaví), lead_key `ChIJIwISzXBJYA0RKN76RDs6b
 - Historia: «dos socios» y «30 años» salen de la llamada.
 - **Fotos:** todas son relleno IA del template (`origen: "ia"`). Sin permiso para las suyas todavía. Sin trabajos (nada de IA en /trabajos).
 - Reseñas: solo las 5 de 5★; sin `valoracion` (media 3,7). Garantía y pregunta «medimos gratis en Valencia» salen de su propia respuesta en Google.
+- Mapa de Google (9-dic): iframe `maps?q=lat,lng&output=embed` (sin clave) en inicio (bajo «Dónde montamos») y /contacto, que solo se carga al pulsar «Ver mapa de Google». Por coordenadas y no por nombre para que no salga la ficha con 3,7★. Apartado propio en /cookies y /privacidad (core dice «sin cookies de terceros»).
 
 ---
 
