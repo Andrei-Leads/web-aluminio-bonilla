@@ -5,7 +5,7 @@ Lead «Aluminio y PVC P.Bonilla» (Sedaví), lead_key `ChIJIwISzXBJYA0RKN76RDs6b
 **Provisional (preguntar en la reunión):**
 - `nombreLegal` (puesto el nombre comercial) y NIF `B00000000` (oculto en el pie; sale en el aviso legal).
 - Email `info@pbonilla.example`.
-- WhatsApp: no hay (el 963 es fijo). Sin WhatsApp no sale la «Hoja de medición» y los botones son solo «Llamar». Con un móvil, añadir `contacto.whatsapp`.
+- WhatsApp: 660 970 347 (dado por ysst el 9-dic). Activa los botones de WhatsApp y la «Hoja de medición».
 - `anioFundacion: 1996` (dijo «30 años»): confirmar el año.
 - Zonas: Sedaví y alrededores, deducidas. Servicios y sus textos: deducidos del nombre y de las reseñas (ventanas, ventanales). Confirmar qué hacen (¿mamparas, puertas, mosquiteras?).
 - Historia: «dos socios» y «30 años» salen de la llamada.

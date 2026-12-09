@@ -18,6 +18,7 @@ export default defineSiteConfig({
   },
   contacto: {
     telefono: "+34963346867",
+    whatsapp: "+34660970347",
     email: "info@pbonilla.example", // PROVISIONAL
     direccion: { calle: "Carrer Azagador de la Torre, 26", cp: "46910", ciudad: "Sedaví", provincia: "Valencia" },
     horario: [
